@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Budget visualization sample - Siqi Guo</title>
+
+  <link rel="stylesheet" href="styles/main.css" />
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <header class="page-header">
+    <h1>Sample federal spending overview</h1>
+    <p>
+      This demo shows how I load a small JSON dataset in the browser,
+      render an accessible chart, and keep a text and table alternative
+      for users who cannot rely on visual charts.
+    </p>
+  </header>
+
+  <main>
+    <section aria-labelledby="chart-heading" class="chart-section">
+      <h2 id="chart-heading">Program spending by year</h2>
+
+      <!-- Chart container -->
+      <div class="chart-wrapper">
+        <canvas id="budgetChart" aria-describedby="chart-description"></canvas>
+      </div>
+
+      <!-- Text description for screen readers -->
+      <p id="chart-description" class="sr-only">
+        Line chart showing three programs - Health, Education, and Climate - from
+        2020 to 2024. Spending increases gradually over time, with Health having
+        the highest values and Climate the lowest, but all three trending upward.
+      </p>
+    </section>
+
+    <section aria-labelledby="table-heading" class="table-section">
+      <h2 id="table-heading">Data table - program spending</h2>
+      <p>
+        The same data used for the chart is available in the table below so that
+        users can review precise values, copy them, or use their own assistive
+        technology to analyse the information.
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <caption>Spending by program in billions of dollars</caption>
+          <thead>
+            <tr>
+              <th scope="col">Year</th>
+              <th scope="col">Health</th>
+              <th scope="col">Education</th>
+              <th scope="col">Climate</th>
+            </tr>
+          </thead>
+          <tbody id="budget-table-body">
+            <!-- Filled dynamically by scripts/app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>
+      Demo created by Siqi Guo as a sample for front end and data visualization work.
+    </p>
+  </footer>
+
+  <script src="scripts/app.js"></script>
+</body>
+
+</html>

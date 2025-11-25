@@ -1,0 +1,32 @@
+[
+  {
+    "year": 2020,
+    "health": 42.3,
+    "education": 21.5,
+    "climate": 10.2
+  },
+  {
+    "year": 2021,
+    "health": 44.8,
+    "education": 22.4,
+    "climate": 11.0
+  },
+  {
+    "year": 2022,
+    "health": 47.1,
+    "education": 23.6,
+    "climate": 12.3
+  },
+  {
+    "year": 2023,
+    "health": 49.0,
+    "education": 24.8,
+    "climate": 13.1
+  },
+  {
+    "year": 2024,
+    "health": 51.2,
+    "education": 26.0,
+    "climate": 14.0
+  }
+]
